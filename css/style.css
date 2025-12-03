@@ -1,0 +1,213 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f0;
+  color: #333;
+  font-size: 18px;
+}
+/* page title */
+header {
+  background-color: #ffcad4;
+  text-align: center;
+  padding: 1em 0;
+}
+
+/* navigation bar */
+nav ul {
+  list-style: none;
+  background-color: #ffe5ec;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 0 1em;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+nav ul li a.active {
+  color: #d6336c;
+}
+
+/* main content */
+main {
+  padding: 30px;
+}
+
+/* index */
+.welcome-image {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0px 2px 10px 1px rgb(0 0 0 / 30%);
+}
+
+.ice-cream {
+  display: inline-block;
+  width: 30%;
+  margin: 1em;
+  text-align: center;
+  vertical-align: top;
+}
+
+
+.ice-cream img {
+  max-width: 200px;
+  max-height: 120px;
+  border-radius: 10px;
+}
+
+.welcome-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 2em;
+}
+
+.welcome-text {
+  background-color: #cdb4db;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: justify;
+  line-height: 35px;
+}
+
+hr {
+  margin: 35px 30px;
+}
+
+.menu-section h2 {
+  text-align: center;
+}
+
+/* history */
+.history-summary {
+  display: block;
+  text-align: center;
+  padding: 12px 24px;
+  background-color: #ffcad4;
+  color: #333;
+  font-weight: bold;
+  font-size: 1.1em;
+  border-radius: 30px;
+  cursor: pointer;
+  margin: 20px auto;
+  width: fit-content;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* when hover */
+.history-summary:hover {
+  background-color: #d6336c;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.history-section {
+  background-color: #a2d2ff;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 15px auto;
+  max-width: 1000px;
+}
+
+.history-section h2 {
+  text-align: center;
+}
+
+.history-text {
+  max-width: 80%;
+  text-align: justify;
+  line-height: 35px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffcad4;
+  border-radius: 20px;
+  padding: 50px;
+  margin-bottom: 30px;
+}
+
+.history-image {
+  width: 100%;
+  max-width: 700px;
+  border-radius: 15px;
+  box-shadow: 0px 2px 10px 1px rgb(0 0 0 / 30%);
+  margin: 0 auto;
+  display: block;
+}
+
+/* register and order */
+form {
+  max-width: 650px;
+  margin: auto;
+  background: #bde0fe;
+  padding: 50px;
+  border-radius: 30px;
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+  text-shadow: 2px 2px 4px #ffffff;
+}
+
+#deliverySection {
+  display: none;
+  margin-top: 10px;
+}
+
+#sameAddressContainer {
+  display: none;
+  margin-top: 10px;
+}
+
+label, input, select, textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 1em;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  width: auto;
+  display: inline-block;
+  margin-right: 0.5em;
+}
+
+legend {
+  text-align: center;
+  color: #5a5a5a;
+  font-size: 18px;
+  font-style: italic;
+}
+
+#cardInfo {
+  display: none;
+}
+
+/* featurespage*/
+.main-features {
+  position: relative;
+  line-height: 1.7;
+  padding: 30px;
+  border: 1px solid #ccc;
+  width: 900px;
+  max-width: 100%;
+  overflow: auto;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+/* footer */
+footer {
+  background-color: #ffd6dc;
+  text-align: center;
+  padding: 1em 0;
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order - Sweet Life</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Place Your Order</h1>
+  </header>
+  <!-- nav bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="order.html" class="active">Order</a></li>
+      <li><a href="features.html">Features</a></li>
+    </ul>
+  </nav>
+  <!-- main content -->
+  <main>
+    <form id="orderForm" action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php" method="post">
+      <!-- order form -->
+      <fieldset>
+      <legend>Fill in the necessary information</legend>
+      <p>Order Type:</p>
+      <label><input type="radio" name="orderType" value="delivery"> Delivery</label>
+      <label><input type="radio" name="orderType" value="pickup"> Pickup</label>
+
+      <div id="deliverySection">
+        <label for="deliveryAddress">Delivery Address:</label>
+        <input type="text" id="deliveryAddress" name="deliveryAddress">
+      </div>
+
+      <div id="sameAddressContainer">
+        <label><input type="checkbox" id="sameAddress"> Same as delivery address</label>
+      </div>
+
+      <label for="billingAddress">Billing Address:</label>
+      <input type="text" id="billingAddress" name="billingAddress">
+
+      <label for="contact">Contact Number:</label>
+      <input type="text" id="contact" name="contact">
+
+      <label for="email">Email for Receipt:</label>
+      <input type="email" id="email" name="email">
+
+      <p>Payment Method:</p>
+      <label><input type="radio" name="payment" value="pickup" id="payonpickup"> Pay on Pickup</label>
+      <label><input type="radio" name="payment" value="online" id="payonline"> Pay Online</label>
+      </fieldset>
+
+      <fieldset id="cardInfo">
+      <legend>Credit Card Information</legend>
+      <div>
+        <label for="cardType">Credit Card Type:</label>
+        <select id="cardType" name="cardType">
+          <option value="">-- Select --</option>
+          <option value="visa">Visa</option>
+          <option value="mastercard">MasterCard</option>
+          <option value="amex">American Express</option>
+        </select>
+
+        <label for="cardNumber">Card Number:</label>
+        <input type="text" id="cardNumber" name="cardNumber">
+      </div>
+      </fieldset>
+      <!-- submit button -->
+      <button type="submit">Submit Order</button>
+    </form>
+  </main>
+  <!-- footer -->
+  <footer>
+    <p>Sweet Life Ice Cream | Assignment 2 - Hoang Minh Tuan Nguyen - 104527639</p>
+  </footer>
+</body>
+</html>

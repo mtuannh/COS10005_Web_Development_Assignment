@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register - Sweet Life</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Register with Sweet Life</h1>
+  </header>
+  <!-- navigation bar -->
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html" class="active">Register</a></li>
+      <li><a href="order.html">Order</a></li>
+      <li><a href="features.html">Features</a></li>
+    </ul>
+  </nav>
+  <!-- main content -->
+  <main>
+    <form id="registerForm" action="http://mercury.swin.edu.au/it000000/cos10005/regtest.php" method="post">
+      <!-- register form -->
+      <fieldset>
+        <legend>User Registration Form</legend>
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username"/>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password"/>
+
+      <label for="password2">Retype Password:</label>
+      <input type="password" id="password2" name="password"/>
+
+      <p>Gender:</p>
+      <label><input type="radio" name="gender" value="male"/> Male</label>
+      <label><input type="radio" name="gender" value="female" /> Female</label>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email"/>
+
+      <p>Favourite Ice Cream:</p>
+      <label><input type="checkbox" name="flavour[]" value="Vanilla" /> Vanilla</label>
+      <label><input type="checkbox" name="flavour[]" value="Chocolate" /> Chocolate</label>
+      <label><input type="checkbox" name="flavour[]" value="Strawberry" /> Strawberry</label>
+
+      <label for="postcode">Postcode:</label>
+      <input type="text" id="postcode" name="postcode"/>
+
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="Australia">Australia</option>
+        <option value="USA">USA</option>
+        <option value="UK">UK</option>
+      </select>
+      <!-- submit button -->
+      <button type="submit">Register</button>
+      </fieldset>
+    </form>
+  </main>
+  <!-- footer -->
+  <footer>
+    <p>Sweet Life Ice Cream | Assignment 2 - Hoang Minh Tuan Nguyen - 104527639</p>
+  </footer>
+</body>
+</html>
